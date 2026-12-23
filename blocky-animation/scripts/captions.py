@@ -4,7 +4,7 @@ Every ffmpeg run waits until no other ffmpeg is running (parallel encodes can cr
 
     python3 captions.py <episode dir>
 
-    python3 mahomes-cutlets/captions.py mahomes-cutlets/b
+    python3 captions.py <episode dir>
 
 Word-timed captions + PARODY tag as a transparent overlay, then the final mixes.
 
