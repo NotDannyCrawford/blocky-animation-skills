@@ -4,8 +4,6 @@ Every ffmpeg run waits until no other ffmpeg is running (parallel encodes can cr
 
     python3 captions.py <episode dir>
 
-    python3 captions.py <episode dir>
-
 Word-timed captions + PARODY tag as a transparent overlay, then the final mixes.
 
     python3 caption_overlay.py <episode dir>
